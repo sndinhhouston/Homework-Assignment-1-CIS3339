@@ -1,0 +1,9 @@
+{
+  "name": "cis3339-homework1",
+  "private": true,
+  "scripts": {
+    "install": "npm --prefix frontend install && npm --prefix backend install",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  }
+}
